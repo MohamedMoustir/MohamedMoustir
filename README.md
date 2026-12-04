@@ -1,21 +1,41 @@
-# Bonjour 👋, Je suis MOHAMED MOUSTIR
+# Bonjour 👋, je suis Mohamed Moustir
 
-## 🌐 Connectez-vous avec moi :
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/MohamedMoustir)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/MohamedMoustir)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)]()
+**Développeur Full-Stack** basé au Maroc 🇲🇦  
+Je construis des produits SaaS et des applications web modernes.
 
-## 🚀 Compétences et outils :
-![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-38B2AC?style=for-the-badge&logo=tailwindcss&logoColor=white)
+---
+
+## 🔭 En ce moment
+
+- 🚀 Je développe **Profimax**, une plateforme SaaS de gestion pour les entreprises
+- 🧱 Je travaille sur l'architecture backend et la migration vers les microservices
+- 🌍 Je parle français, anglais et darija
+
+---
+
+## 🛠️ Compétences et outils
+
+**Frontend**  
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-38B2AC?style=for-the-badge&logo=tailwindcss&logoColor=white)
+
+**Backend**  
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 
-## 📊 Mes statistiques GitHub :
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=MohamedMoustir&show_icons=true&theme=radical)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=MohamedMoustir&layout=compact&theme=radical)
+---
 
-## 🔥 Activité récente :
-[![GitHub Streak](https://streak-stats.demolab.com?user=MohamedMoustir&theme=radical)](https://git.io/streak-stats)
+## 📊 Activité GitHub
+
+[![GitHub Streak](https://streak-stats.demolab.com?user=MohamedMoustir&theme=radical&hide_border=true)](https://git.io/streak-stats)
+
+---
+
+## 🌐 Me contacter
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/MohamedMoustir)
+[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/MohamedMoustir)
